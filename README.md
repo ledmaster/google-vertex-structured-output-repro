@@ -1,5 +1,7 @@
 # Google Vertex structured-output reproduction
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 This minimal reproduction sends the same image, prompt, Pydantic schema, model, and medium thinking level through three paths:
 
 1. OpenRouter routed to Google AI Studio
